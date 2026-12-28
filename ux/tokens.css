@@ -1,0 +1,109 @@
+/* Nightly design tokens. Source of truth: ux/design-tokens.md. Same values as the Penpot token set "core". */
+:root {
+  /* Color */
+  --color-page: #FAFAF9;
+  --color-page-alt: #F0F0EE;
+  --color-card: #E6E6E3;
+  --color-text: #2E2E2C;
+  --color-text-secondary: #5F5F5C;
+  --color-divider: #DADAD7;
+  --color-border: #82827F;
+  --color-accent: #3B3B39;
+  --color-accent-hover: #232321;
+  --color-on-accent: #FAFAF9;
+  --color-graphite: #3E3E3C;
+  --color-on-graphite: #F2F2F0;
+  --color-on-graphite-muted: #CFCFCC;
+  --color-focus: #2E2E2C;
+  --color-scrim: rgb(46 46 44 / 0.4);
+
+  /* Spacing, 8px base (4px half step) */
+  --space-half: 4px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-12: 96px;
+  --space-16: 128px;
+
+  /* Section padding (vertical) and page margins */
+  --section-pad-y: var(--space-16);
+  --page-margin: 72px;
+  --grid-gutter: 24px;
+  --content-max: 1440px;
+
+  /* Shape and lines: sharp edges, no shadows */
+  --radius: 0;
+  --border-hairline: 1px;
+  --border-focus: 2px;
+  --focus-offset: 2px;
+
+  /* Type families and weights */
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --weight-regular: 400;
+  --weight-semibold: 600;
+
+  /* Type scale, desktop (size / line height) */
+  --size-display: 72px;  --lh-display: 76px;
+  --size-h1: 56px;       --lh-h1: 60px;
+  --size-h2: 40px;       --lh-h2: 46px;
+  --size-h3: 28px;       --lh-h3: 34px;
+  --size-h4: 22px;       --lh-h4: 28px;
+  --size-body-lg: 18px;  --lh-body-lg: 28px;
+  --size-body: 16px;     --lh-body: 26px;
+  --size-caption: 13px;  --lh-caption: 20px;
+  --size-overline: 12px; --lh-overline: 16px;
+  --size-price: 16px;    --lh-price: 24px;
+  --size-price-lg: 24px; --lh-price-lg: 32px;
+
+  /* Letter spacing */
+  --tracking-display: -0.014em;
+  --tracking-heading: -0.009em;
+  --tracking-body: 0;
+  --tracking-price: 0.025em;
+  --tracking-caps: 0.16em;
+
+  /* Motion (see ux/motion-notes.md) */
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --dur-slow: 500ms;
+  --dur-zoom: 700ms;
+  --ease-standard: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* Mobile type scale and spacing (below 768px) */
+@media (max-width: 767px) {
+  :root {
+    --size-display: 44px;  --lh-display: 48px;
+    --size-h1: 36px;       --lh-h1: 40px;
+    --size-h2: 30px;       --lh-h2: 36px;
+    --size-h3: 24px;       --lh-h3: 30px;
+    --size-h4: 20px;       --lh-h4: 26px;
+    --lh-body: 24px;
+    --section-pad-y: var(--space-8);
+    --page-margin: 24px;
+    --grid-gutter: 16px;
+  }
+}
+
+/* Tablet (768 to 1279px) */
+@media (min-width: 768px) and (max-width: 1279px) {
+  :root {
+    --section-pad-y: var(--space-12);
+    --page-margin: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+    --dur-zoom: 0ms;
+  }
+}
